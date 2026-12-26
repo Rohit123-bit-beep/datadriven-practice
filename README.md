@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rohit_1308), committed her
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Nobody's Byline](./practice/sql/nobody-s-byline) | SQL | Hard | 2026-12-26 |
 | [The Cold Aisle](./practice/python/the-cold-aisle) | Python | Medium | 2026-12-25 |
 | [The Understudies](./practice/sql/the-understudies) | SQL | Easy | 2026-12-25 |
 | [The Quiet Months](./practice/sql/the-quiet-months) | SQL | Hard | 2026-12-24 |
