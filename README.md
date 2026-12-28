@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rohit_1308), committed her
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [The Long Way Up](./practice/python/the-long-way-up) | Python | Medium | 2026-12-27 |
-| [The Quiet Shelf](./practice/sql/the-quiet-shelf) | SQL | Hard | 2026-12-27 |
+| [The Quiet Shelf](./practice/sql/the-quiet-shelf) | SQL | Easy | 2026-12-27 |
 | [The Long Way Down](./practice/python/the-long-way-down) | Python | Easy | 2026-12-26 |
 | [Nobody's Byline](./practice/sql/nobody-s-byline) | SQL | Easy | 2026-12-26 |
 | [The Cold Aisle](./practice/python/the-cold-aisle) | Python | Easy | 2026-12-25 |
