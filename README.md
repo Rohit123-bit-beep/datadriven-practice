@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rohit_1308), committed her
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [What the Ledger Remembers](./practice/python/what-the-ledger-remembers) | Python | Easy | 2026-12-30 |
 | [Night After Night](./practice/sql/night-after-night) | SQL | Medium | 2026-12-30 |
 | [What Monday Remembers](./practice/sql/what-monday-remembers) | SQL | Medium | 2026-12-29 |
 | [The Most We Share](./practice/python/the-most-we-share) | Python | Medium | 2026-12-29 |
