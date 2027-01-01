@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/rohit_1308), committed her
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Where the Week Begins](./practice/python/where-the-week-begins) | Python | Hard | 2027-01-01 |
 | [North of the Line](./practice/sql/north-of-the-line) | SQL | Medium | 2027-01-01 |
 | [A Fresh Coat of Paint](./practice/sql/a-fresh-coat-of-paint) | SQL | Easy | 2026-12-30 |
 | [Every Last Worker](./practice/sql/every-last-worker) | SQL | Medium | 2026-12-30 |
